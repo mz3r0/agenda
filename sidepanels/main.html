@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Main side panel with the user's collections.">
+
+    <title>Agenda - Collections</title>
+    <base target="_blank">
+    <link rel="stylesheet" href="../css/pico.min.css">
+    <link rel="stylesheet" href="../css/overrides.css">
+    <script type="module" src="../db/dexie-wrapper.mjs"></script>
+    <script type="module" src="main.js" defer></script>
+</head>
+
+<body>
+    <nav class="container">
+        <ul>
+            <li>
+                <p>Theme:</p>
+            </li>
+            <li>
+                <p><a href="#" data-theme-switcher="auto">Auto</a></p>
+            </li>
+            <li>
+                <p><a href="#" data-theme-switcher="light">Light</a></p>
+            </li>
+            <li>
+                <p><a href="#" data-theme-switcher="dark">Dark</a></p>
+            </li>
+            <li>
+                <p>|</p>
+            </li>
+            <li>
+                <p><a href="../options/options.html" target="_blank">[Options]</a></p>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="h1">
+            <img src="../images/icon-48.png" alt="Extension logo" class="a-il" width="40">
+            <h1 class="a-il"> - My Notebooks</h1>
+        </div>
+
+        <br>
+
+        <dialog id="notebook-modal">
+            <article class="h100-m100">
+                <header>
+                    <button id="modal-close" aria-label="Close" rel="prev" data-target="notebook-modal"></button>
+                    <h4>Notebook URL/Name</h4>
+                </header>
+
+                <ul>
+                    <li id="date-created">Created: Saturday, April 15</li>
+                    <li id="date-modified">Modified: 10:00am - 12:00pm</li>
+                </ul>
+                
+                <footer>
+                    <p id="quota-status" hidden></p>
+                    <button id="modal-cancel" role="button" class="secondary" data-target="notebook-modal" autofocus>
+                        Cancel
+                    </button>
+                    <button id="modal-confirm" class="secondary" data-target="notebook-modal" disabled>
+                        Save
+                    </button>
+                    <button id="modal-summarize">
+                        Summarize ✨
+                    </button>
+                </footer>
+            </article>
+        </dialog>
+
+        <section id="collections">
+            <details name="temporary" open hidden>
+                <summary><button class="outline pill">Temporary</button></summary>
+                <ul>
+                    <li>Temporary</li>
+                </ul>
+            </details>
+            <hr id="first-hr" hidden />
+
+            <details name="article" open>
+                <summary><button class="outline pill">Article</button></summary>
+                <ul>
+                    <li>Nothing here yet</li>
+                </ul>
+            </details>
+            <hr />
+
+            <details name="video" open>
+                <summary><button class="outline pill">Video</button></summary>
+                <ul>
+                    <li>Nothing to show</li>
+                </ul>
+            </details>
+            <hr />
+
+            <details name="paper" open>
+                <summary><button class="outline pill">Paper</button></summary>
+                <ul>
+                    <li>Feels empty</li>
+                </ul>
+            </details>
+            <hr />
+
+            <details name="misc" open>
+                <summary><button class="outline pill">Misc</button></summary>
+                <ul>
+                    <li>None added yet</li>
+                </ul>
+            </details>
+            <hr />
+
+            <details name="lexicon" open>
+                <summary><button class="outline pill">Lexicon</button></summary>
+                <ul>
+                    <li>Zero found</li>
+                </ul>
+            </details>
+            <hr />
+
+            <details name="custom" open>
+                <summary><button class="outline pill">Custom</button></summary>
+                <ul>
+                    <li>Maybe one day</li>
+                </ul>
+            </details>
+            <hr />
+
+            <details name="nobweb">
+                <summary><button class="outline pill">Non-web</button></summary>
+                <ul>
+                    <li>From chrome:// and such...</li>
+                </ul>
+            </details>
+        </section>
+
+    </main>
+
+    <footer class="container">
+        Made with love by <a href="https://github.com/mz3r0">M. Andrei T.</a>
+    </footer>
+
+    <script src="../js/minimal-theme-switcher.js"></script>
+    <script src="../js/modal.js"></script>
+</body>
+
+</html>

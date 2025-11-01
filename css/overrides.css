@@ -1,0 +1,94 @@
+html {
+    scrollbar-gutter: stable;
+}
+
+ul,
+ol {
+    padding-left: 15px;
+}
+
+.h1 h1 {
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+}
+
+#settings-nav button {
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.a-il {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.hidden {
+    display: none;
+}
+
+.panel {
+    padding: 1rem;
+    border-top: 1px solid #ddd;
+}
+
+#model-status {
+    margin-bottom: 0;
+}
+
+.pill {
+    display: inline-block;
+    padding: .1rem 1.5rem;
+    border-radius: 9999px;
+}
+
+.h100-m100 {
+    height: calc(100% - 50px);
+    max-height: none;
+}
+
+/* 
+.auto‑grow {
+    min-height: 1rem;
+    height: auto;
+    overflow-y: hidden;
+    resize: none;
+}
+*/
+
+.tf-wrap {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.tf-wrap textarea{
+    font-size: .7rem;
+}
+
+/* hide the checkbox by default */
+.tf-wrap .tf-check {
+    position: absolute;
+    top: .3rem;
+    right: -0.3rem;
+    opacity: 0;
+    transition: opacity .12s ease;
+}
+
+/* show it when the wrapper (or the textarea) is hovered */
+.tf-wrap:hover .tf-check,
+.tf-wrap textarea:hover+.tf-check {
+    opacity: 1;
+}
+
+/* keep it visible once it’s been checked */
+.tf-wrap .tf-check:checked {
+    opacity: 1;
+}
+
+#notebook-modal footer button {
+    padding: 8px 12px;
+    font-size: .8rem;
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html hidden>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Welcome screen with model status check.">
+
+    <title>Welcome to Agenda</title>
+    <base target="_blank">
+    <link rel="stylesheet" href="../css/pico.min.css">
+    <link rel="stylesheet" href="../css/overrides.css">
+</head>
+
+<body>
+    <nav class="container">
+        <ul>
+            <li>
+                <p>Theme:</p>
+            </li>
+            <li>
+                <p><a href="#" data-theme-switcher="auto">Auto</a></p>
+            </li>
+            <li>
+                <p><a href="#" data-theme-switcher="light">Light</a></p>
+            </li>
+            <li>
+                <p><a href="#" data-theme-switcher="dark">Dark</a></p>
+            </li>
+            <li>
+                <p>|</p>
+            </li>
+            <li>
+                <p><a href="../options/options.html" target="_blank">[Options]</a></p>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <img src="../images/icon-128.png" alt="Extension logo" width="96" height="96">
+        <h1>Welcome to Agenda!</h1>
+
+        <p>
+            Update: Summarizer API has shipped in Chrome 138. It's active by default and you may ignore the setup.
+        </p>
+
+        <p>
+            <b>To get started, ensure the following:</b>
+        </p>
+
+        <ol>
+            <li>The device hardware <a href="https://developer.chrome.com/docs/ai/get-started#requirements">supports</a>
+                Gemini Nano
+            </li>
+            <li>The APIs are enabled:</li>
+            <ul>
+                <li>chrome://flags/#optimization-guide-on-device-model</li>
+                <li>chrome://flags/#summarization-api-for-gemini-nano</li>
+            </ul>
+            <li>Chrome is restarted</li>
+            <li>In <code>chrome://components</code>, you must click "Check for updates" on the component called
+                "Optimization Guide On Device Model". It may trigger a download for the model files, which can take 1-3
+                min because the model size is a few GB!</li>
+            <li>The model status is <b>available</b> (Click below!)</li>
+        </ol>
+
+        <article>
+            <div class="grid">
+                <button id="check-availability">Check model status</button>
+                <h5 id="model-status">Status: -</h5>
+            </div>
+        </article>
+
+        <article>
+            <details name="extra-flags">
+                <summary>Extra flags to enable for future features!</summary>
+                <ul>
+                    <li>chrome://flags/#prompt-api-for-gemini-nano</li>
+                    <li>chrome://flags/#prompt-api-for-gemini-nano-multimodal-input</li>
+                    <li>chrome://flags/#writer-api-for-gemini-nano</li>
+                    <li>chrome://flags/#rewriter-api-for-gemini-nano</li>
+                    <li>chrome://flags/#proofreader-api-for-gemini-nano</li>
+                </ul>
+            </details>
+        </article>
+
+        <article>
+            <div class="grid">
+                <button id="to-main-panel-button" href="main.html" disabled>Go to main panel</button>
+                <p>You can come back to these in Options > Setup requirements.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer class="container">
+        Made with love by <a href="https://github.com/mz3r0">M. Andrei T.</a>
+    </footer>
+
+    <script src="../js/minimal-theme-switcher.js"></script>
+    <script type="module" src="welcome.js"></script>
+</body>
+
+</html>

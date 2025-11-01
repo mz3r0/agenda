@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Extension options page.">
+
+    <title>Agenda - Options</title>
+    <base target="_blank">
+    <link rel="stylesheet" href="../css/pico.min.css">
+    <link rel="stylesheet" href="../css/overrides.css">
+</head>
+
+<body>
+    <nav class="container">
+        <ul>
+            <li>
+                <p>Theme:</p>
+            </li>
+            <li>
+                <p><a href="#" data-theme-switcher="auto">Auto</a></p>
+            </li>
+            <li>
+                <p><a href="#" data-theme-switcher="light">Light</a></p>
+            </li>
+            <li>
+                <p><a href="#" data-theme-switcher="dark">Dark</a></p>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="h1">
+            <img src="../images/icon-48.png" alt="Extension logo" class="a-il" width="40">
+            <h1 class="a-il"> - Options</h1>
+        </div>
+
+        <br>
+
+        <div role="grid" id="settings-nav">
+            <button data-key="data">Data</button>
+            <button class="outline" data-key="extension">Extension</button>
+            <button class="outline" data-key="requirements">Requirements</button>
+        </div>
+
+        <br>
+
+        <section id="data-section" class="panel">
+            <h2>Data Settings</h2>
+            <p>Settings related to data management will go here.</p>
+        </section>
+
+        <section id="extension-section" class="panel" hidden>
+            <h2>Extension Settings</h2>
+            <p>Settings related to the extension behavior will go here.</p>
+        </section>
+
+        <section id="requirements-section" class="panel" hidden>
+            <h2>Setup requirements</h2>
+
+            <ol>
+                <li>The device hardware <a
+                        href="https://developer.chrome.com/docs/ai/get-started#requirements">supports</a>
+                    Gemini Nano
+                </li>
+                <li>The APIs are enabled:</li>
+                <ul>
+                    <li>chrome://flags/#optimization-guide-on-device-model</li>
+                    <li>chrome://flags/#summarization-api-for-gemini-nano</li>
+                </ul>
+                <li>Chrome is restarted</li>
+                <li>In <code>chrome://components</code>, you must click "Check for updates" on the component called
+                    "Optimization Guide On Device Model". It may trigger a download for the model files, which can take
+                    1-3
+                    min because the model size is a few GB!</li>
+                <li>The model status is <b>available</b> (Click below!)</li>
+            </ol>
+
+            <article>
+                <div class="grid">
+                    <button id="check-availability">Check model status</button>
+                    <h5 id="model-status">Status: -</h5>
+                </div>
+            </article>
+
+            <article>
+                <details name="extra-flags">
+                    <summary>Extra flags to enable for future features!</summary>
+                    <ul>
+                        <li>chrome://flags/#prompt-api-for-gemini-nano</li>
+                        <li>chrome://flags/#prompt-api-for-gemini-nano-multimodal-input</li>
+                        <li>chrome://flags/#writer-api-for-gemini-nano</li>
+                        <li>chrome://flags/#rewriter-api-for-gemini-nano</li>
+                        <li>chrome://flags/#proofreader-api-for-gemini-nano</li>
+                    </ul>
+                </details>
+            </article>
+        </section>
+
+    </main>
+
+    <footer class="container">
+        Made with love by <a href="https://github.com/mz3r0">M. Andrei T.</a>
+    </footer>
+
+    <script src="../js/minimal-theme-switcher.js"></script>
+    <script type="module" src="options.js"></script>
+</body>
+
+</html>
